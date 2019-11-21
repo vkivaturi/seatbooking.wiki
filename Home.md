@@ -7,7 +7,7 @@ This application has only 1 main external dependency - access to Google Cloud Fi
 Customers and Admin are the two key actors in this application. Key functionalities available are:
 
 1. Customer can sign up using email id and phone number. Phone number is required since the shuttle providers/drivers may want to contact customers during pickups / drop.
-![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Signup.png)
+![User registration](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Signup.png)
 
 2. A sign in page for customer to login.
 ![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Sign%20in.png)
@@ -31,7 +31,4 @@ Customers and Admin are the two key actors in this application. Key functionalit
 
 
 Please check the "Issues" tab in GitHub for the list of pending features that will make this product even better. We will work on those if shuttle providers upvote the same.
-
-Below are the screenshots of the existing application. These are taken from a laptop browser. Similar view is available through mobile browsers as well.
-
 
