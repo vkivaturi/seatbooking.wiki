@@ -7,7 +7,7 @@ This application has only 1 main external dependency - access to Google Cloud Fi
 Customers and Admin are the two key actors in this application. Key functionalities available are:
 
 1. Customer can sign up using email id and phone number. Phone number is required since the shuttle providers/drivers may want to contact customers during pickups / drop.
-![](https://drive.google.com/file/d/1mtUiFCJ4M-7EUtEn3A6Q3HvPhY8n7KkB/view?usp=sharing)
+![Signup page](https://drive.google.com/file/d/1mtUiFCJ4M-7EUtEn3A6Q3HvPhY8n7KkB/view)
 
 2. A sign in page for customer to login.
 
