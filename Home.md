@@ -10,19 +10,22 @@ Customers and Admin are the two key actors in this application. Key functionalit
 ![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Signup.png)
 
 2. A sign in page for customer to login.
-
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Sign%20in.png)
 
 3. Seat booking page where customer select their schedule and route. This page has a recall capability where it can auto suggest the pickup and drop points based on previous booking made by the customer. This ensures a customer does not spend more than 10 seconds to book his/her seat.
-
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Book%20seat.png)
 
 3. Customer can cancel the seat they booked already or change the name and phone number of rider in case they made the booking on behalf of someone else.
-
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Cancel%20booking.png)
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/User%20-%20Change%20rider.png)
 
 4. Admins can search all bookings and get a good view of the customers in each route.
-
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/Admin%20-%20all%20bookings.png)
 
 5. Admins can create, update and delete routes. 
-
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/Admin%20-%20add%20route.png)
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/Admin%20-%20update%20route.png)
+![](https://github.com/vkivaturi/seatbooking/blob/screenshots/Admin%20-%20delete%20route.png)
 
 6. Route capacity is configurable by the admin so that a vehicle does not get overbooked.
 
